@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "first team work",
+  "homepage": "https://github.com/mmx10d/FirstTeamWork#readme",
+  "bugs": {
+    "url": "https://github.com/mmx10d/FirstTeamWork/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmx10d/FirstTeamWork.git"
+  },
+  "license": "ISC",
+  "author": "mmx10d",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
