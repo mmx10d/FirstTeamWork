@@ -1,1 +1,14 @@
-[{"roomId":0,"roomPassword":false,"owner":{"name":null,"used":"wating"},"guest":{"name":null,"used":"wating"}}]
+[
+  {
+    "roomId": 0,
+    "roomPassword": false,
+    "owner": {
+      "name": null,
+      "used": "wating"
+    },
+    "guest": {
+      "name": null,
+      "used": "wating"
+    }
+  }
+]

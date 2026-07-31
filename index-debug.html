@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debug</title>
+  <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+</head>
+
+<body>
+  <div>
+    <button id="scissor">✂</button>
+    <button id="papper">📄</button>
+    <button id="rock">rock</button>
+  </div>
+  <script>
+    const scissor = document.querySelector("#scissor");
+    const papper = document.querySelector("#papper");
+    const rock = document.querySelector("#rock");
+
+    const socket = io("http://localhost:3000");
+    const str = { roomId: 1, player: "owner", action: "paper" };
+
+
+    scissor.onclick = () => emit("scissor");
+    papper.onclick = () => emit("papper");
+    rock.onclick = () => emit("rock");
+    
+    function emit(action){
+      console.log(str)
+      let data = {...str, action: action};
+      socket.emit("action", data)
+    }
+    
+    socket.on("action", data => {
+      if(data.roomId === str.roomId){
+        console.log("fromServer: " +JSON.stringify(data))
+      }
+      else{
+        console.log("thats another room")
+      }
+    })
+  </script>
+</body>
+
+</html>
